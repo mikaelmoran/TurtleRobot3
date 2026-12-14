@@ -1,0 +1,120 @@
+<p align="center">
+  <img src="docs/img/studio.jpg" alt="TurtleRobot Studio" width="820">
+</p>
+
+<h1 align="center">TurtleRobot 3.0</h1>
+
+<p align="center">
+  <b>A 3D-printed drawing robot on an ESP32-C3.</b><br>
+  Flash it from your browser, connect it to your WiFi and draw from any phone, tablet or computer.
+</p>
+
+<p align="center">
+  <a href="https://mikaelmoran.github.io/TurtleRobot3/"><b>⚡ Install the firmware in your browser</b></a> ·
+  <a href="../../releases/latest">Download</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#help">Help</a>
+</p>
+
+---
+
+## What is it?
+
+TurtleRobot is a small robot that drives over a sheet of paper and draws with a real pen. It hosts its own web app, so there is nothing to install: open the robot's page in a browser and start drawing – or program it with blocks.
+
+- **Drawing studio** – lines, freehand, circles, rectangles, arcs, smooth curves, stars, spirals, hearts, arrows and text
+- **Templates** – mandala, flower, maze, spirograph, turning squares and a name plate
+- **Text in many fonts** – single-line pen fonts with å, ä, ö, é, ü, ñ and more, or any font on your computer as outlines
+- **Fill and patterns** – hatch shapes and repeat them in a grid or a ring
+- **Images** – import photos, SVG or DXF and turn them into pen lines
+- **Smart route** – shortest pen-up route, backs up instead of turning round, and shows the total time before you start
+- **Paper sizes** – A5 to A1 and US sizes, slower drawing on small paper for clean lines
+- **Pen colours and layers** – pauses for every pen change
+- **Safety** – knows its own size, stays on the paper and drives round virtual walls
+- **Blockly Studio** – learn to code with blocks, with a live preview
+- **Updates over WiFi** – no cable needed after the first install
+
+| | |
+|---|---|
+| ![Route and time](docs/img/route.jpg) | ![Templates](docs/img/templates.jpg) |
+| ![Fonts](docs/img/fonts.jpg) | ![Blockly](docs/img/blockly.jpg) |
+
+## Getting started
+
+1. **Print and build** the robot – see the 3D model and build guide on MakerWorld *(link coming soon)*.
+2. **Install the firmware** – open the [web installer](https://mikaelmoran.github.io/TurtleRobot3/) in **Chrome or Edge** on a computer, connect the ESP32-C3 with a USB data cable and press **Install TurtleRobot**. Allow *Erase device* the first time.
+3. **Connect to WiFi** – on your phone, join the WiFi **`TurtleRobot-AP`**. A setup page opens (or go to `192.168.4.1`). Choose your home network (2.4 GHz) and enter the password.
+4. **Open the studio** – go to **http://turtlebot.local** (or the robot's IP address from your router).
+5. **Set up** – in *Settings*, set the pen up/down angles, enter the robot's size and run the two calibration tests.
+6. **Draw!** – choose the paper size, place the robot on the ⊕ start mark with its nose up and press **Draw!**
+
+## Hardware
+
+| Part | Qty |
+|---|---|
+| ESP32-C3 board (e.g. ESP32-C3 SuperMini) | 1 |
+| 28BYJ-48 5 V stepper motor | 2 |
+| ULN2003 stepper driver | 2 |
+| Micro servo (SG90 or similar) for the pen | 1 |
+| Pen or fine marker | 1 |
+
+| Connection | ESP32-C3 pin |
+|---|---|
+| Left motor IN1 · IN2 · IN3 · IN4 | GPIO 4 · 3 · 2 · 1 |
+| Right motor IN1 · IN2 · IN3 · IN4 | GPIO 5 · 6 · 7 · 8 |
+| Pen servo signal | GPIO 10 |
+| Drivers and servo power | 5 V and GND |
+
+The full parts list, print settings and build guide are on the MakerWorld page.
+
+## Firmware files
+
+Every [release](../../releases/latest) has:
+
+| File | Use it for |
+|---|---|
+| `turtlerobot3-x.y.z-factory.bin` | First install over USB. Flash at address `0x0` (the web installer does this for you). |
+| `turtlerobot3-x.y.z-ota.bin` | Updates over WiFi: open `http://turtlebot.local/update` and upload it. Settings and calibration are kept. |
+| `SHA256SUMS.txt` | Checksums of the files. |
+
+Flashing by hand with esptool:
+
+```
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.0-factory.bin
+```
+
+## Help
+
+<details><summary><b>The installer does not find the board</b></summary>
+
+- Use a USB **data** cable and avoid USB hubs.
+- Hold the **BOOT** button, plug in the cable, let go, and press Install again.
+- Close other programs that use the port (Arduino IDE, PlatformIO, serial monitors).
+- Flashing only works in Chrome or Edge on a computer.
+</details>
+
+<details><summary><b>The TurtleRobot-AP WiFi does not show up</b></summary>
+
+The setup hotspot appears when the robot cannot join a known network. It stays on for 3 minutes, then the robot restarts and tries again. Power it off and on and wait 20 seconds.
+</details>
+
+<details><summary><b>turtlebot.local does not open</b></summary>
+
+Be on the same WiFi as the robot and type `http://` (not https). Some Android phones and networks do not support `.local` names – use the robot's IP address from your router's device list instead.
+</details>
+
+<details><summary><b>Drawings are the wrong size or circles do not close</b></summary>
+
+Run *Settings → Calibration*: drive 200 mm and enter the measured distance, then turn 360° and enter the real angle.
+</details>
+
+<details><summary><b>A wheel turns the wrong way</b></summary>
+
+Swap that motor's IN1/IN4 and IN2/IN3 wires.
+</details>
+
+## License
+
+The firmware is free for personal, non-commercial use and may be shared in its original, unaltered form. See [LICENSE.md](LICENSE.md). The source code is not public.
+
+© 2025 Mikael Morán
