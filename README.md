@@ -74,13 +74,13 @@ Every [release](../../releases/latest) has:
 | File | Use it for |
 |---|---|
 | `turtlerobot3-x.y.z-factory.bin` | First install over USB. Flash at address `0x0` (the web installer does this for you). |
-| `turtlerobot3-x.y.z-ota.bin` | Updates over WiFi: open `http://turtlebot.local/update` and upload it. Settings and calibration are kept. |
+| `turtlerobot3-x.y.z-ota.bin` | Updates over WiFi by hand: open `http://turtlebot.local/update` and upload it. From 3.0.2 the robot's page finds new versions itself (*Settings → System → Update now*). Settings and calibration are kept. |
 | `SHA256SUMS.txt` | Checksums of the files. |
 
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.1-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.2-factory.bin
 ```
 
 ## Help

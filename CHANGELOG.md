@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2
+
+- The robot's page checks for new versions and shows what is new (Settings → System)
+- Update now: downloads the new firmware and installs it on the robot in one click; settings and calibration are kept
+- Check now button, and a switch to turn the automatic check off
+
 ## 3.0.1
 
 - Settings → Wheels: type in the wheel diameter and wheel base directly, with a picture that shows where to measure

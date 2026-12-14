@@ -1,0 +1,12 @@
+{
+  "version": "3.0.2",
+  "released": "2026-12-14",
+  "ota": "firmware/turtlerobot3-3.0.2-ota.bin",
+  "size": 1687456,
+  "notes": [
+    "The robot's page checks for new versions and shows what is new (Settings → System)",
+    "Update now: downloads the new firmware and installs it on the robot in one click; settings and calibration are kept",
+    "Check now button, and a switch to turn the automatic check off"
+  ],
+  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.0.2"
+}
