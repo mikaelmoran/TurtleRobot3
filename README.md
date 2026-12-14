@@ -52,11 +52,13 @@ TurtleRobot is a small robot that drives over a sheet of paper and draws with a 
 
 | Part | Qty |
 |---|---|
-| ESP32-C3 board (e.g. ESP32-C3 SuperMini) | 1 |
+| ESP32-C3 SuperMini with its expansion board | 1 |
 | 28BYJ-48 5 V stepper motor | 2 |
 | ULN2003 stepper driver | 2 |
 | Micro servo (SG90 or similar) for the pen | 1 |
 | Pen or fine marker | 1 |
+
+![Wiring diagram: ESP32-C3 SuperMini on its expansion board, two ULN2003 drivers with 28BYJ-48 motors and an SG90 pen servo](docs/img/wiring.svg)
 
 | Connection | ESP32-C3 pin |
 |---|---|

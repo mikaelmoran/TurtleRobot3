@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" style="font-family:Inter,ui-sans-serif,-apple-system,'Segoe UI',Roboto,sans-serif">
+<rect width="1200" height="850" rx="24" fill="#f8fafc"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#0f172a" text-anchor="start" >TurtleRobot 3 · Wiring</text>
+<text x="40" y="78" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" >ESP32-C3 SuperMini on its expansion board, two ULN2003 drivers with 28BYJ-48 motors, and an SG90 pen servo</text>
+<rect x="170" y="250" width="190" height="220" rx="10" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+<rect x="230" y="320" width="70" height="90" rx="4" fill="#111827"/>
+<text x="265" y="370" font-size="11" font-weight="700" fill="#e5e7eb" text-anchor="middle" >ULN2003</text>
+<circle cx="240" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="257" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="274" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="291" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<rect x="225" y="236" width="80" height="24" rx="3" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="265" y="290" font-size="14" font-weight="700" fill="#f0fdf4" text-anchor="middle" >Left driver</text>
+<circle cx="360" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="348" y="305" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="end" >IN1</text>
+<circle cx="360" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="348" y="345" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="end" >IN2</text>
+<circle cx="360" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="348" y="385" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="end" >IN3</text>
+<circle cx="360" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="348" y="425" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="end" >IN4</text>
+<circle cx="170" cy="445" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="182" y="450" font-size="16" font-weight="700" fill="#f0fdf4" text-anchor="start" >−</text>
+<circle cx="170" cy="415" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="182" y="420" font-size="16" font-weight="700" fill="#f0fdf4" text-anchor="start" >+</text>
+<rect x="840" y="250" width="190" height="220" rx="10" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+<rect x="900" y="320" width="70" height="90" rx="4" fill="#111827"/>
+<text x="935" y="370" font-size="11" font-weight="700" fill="#e5e7eb" text-anchor="middle" >ULN2003</text>
+<circle cx="910" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="927" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="944" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<circle cx="961" cy="435" r="5" fill="#ef4444" opacity=".85"/>
+<rect x="895" y="236" width="80" height="24" rx="3" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="935" y="290" font-size="14" font-weight="700" fill="#f0fdf4" text-anchor="middle" >Right driver</text>
+<circle cx="840" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="852" y="305" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="start" >IN1</text>
+<circle cx="840" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="852" y="345" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="start" >IN2</text>
+<circle cx="840" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="852" y="385" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="start" >IN3</text>
+<circle cx="840" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="852" y="425" font-size="13" font-weight="700" fill="#f0fdf4" text-anchor="start" >IN4</text>
+<circle cx="1030" cy="445" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="1018" y="450" font-size="16" font-weight="700" fill="#f0fdf4" text-anchor="end" >−</text>
+<circle cx="1030" cy="415" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="1018" y="420" font-size="16" font-weight="700" fill="#f0fdf4" text-anchor="end" >+</text>
+<rect x="259" y="208" width="12" height="28" fill="#64748b"/>
+<rect x="251" y="208" width="5" height="28" fill="#2563eb"/>
+<rect x="257" y="208" width="5" height="28" fill="#ec4899"/>
+<rect x="263" y="208" width="5" height="28" fill="#eab308"/>
+<rect x="269" y="208" width="5" height="28" fill="#f97316"/>
+<rect x="275" y="208" width="5" height="28" fill="#ef4444"/>
+<circle cx="265" cy="160" r="52" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<circle cx="265" cy="160" r="40" fill="#e2e8f0" stroke="#94a3b8"/>
+<circle cx="265" cy="144" r="9" fill="#facc15" stroke="#854d0e"/>
+<text x="265" y="176" font-size="12" font-weight="700" fill="#334155" text-anchor="middle" >28BYJ-48</text>
+<text x="335" y="130" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >Left wheel</text>
+<text x="335" y="150" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" >5 V stepper</text>
+<rect x="929" y="208" width="12" height="28" fill="#64748b"/>
+<rect x="921" y="208" width="5" height="28" fill="#2563eb"/>
+<rect x="927" y="208" width="5" height="28" fill="#ec4899"/>
+<rect x="933" y="208" width="5" height="28" fill="#eab308"/>
+<rect x="939" y="208" width="5" height="28" fill="#f97316"/>
+<rect x="945" y="208" width="5" height="28" fill="#ef4444"/>
+<circle cx="935" cy="160" r="52" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<circle cx="935" cy="160" r="40" fill="#e2e8f0" stroke="#94a3b8"/>
+<circle cx="935" cy="144" r="9" fill="#facc15" stroke="#854d0e"/>
+<text x="935" y="176" font-size="12" font-weight="700" fill="#334155" text-anchor="middle" >28BYJ-48</text>
+<text x="865" y="130" font-size="15" font-weight="700" fill="#0f172a" text-anchor="end" >Right wheel</text>
+<text x="865" y="150" font-size="12" font-weight="400" fill="#64748b" text-anchor="end" >5 V stepper</text>
+<rect x="470" y="230" width="260" height="420" rx="14" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+<text x="600" y="588" font-size="14" font-weight="700" fill="#dbeafe" text-anchor="middle" >Expansion board</text>
+<text x="600" y="605" font-size="11" font-weight="400" fill="#93c5fd" text-anchor="middle" >pins labelled S · V · G</text>
+<rect x="545" y="262" width="110" height="170" rx="8" fill="#111827" stroke="#000"/>
+<rect x="578" y="234" width="44" height="22" rx="7" fill="#9ca3af" stroke="#4b5563"/>
+<rect x="572" y="315" width="56" height="56" rx="4" fill="#374151"/>
+<text x="600" y="347" font-size="13" font-weight="700" fill="#e5e7eb" text-anchor="middle" >C3</text>
+<text x="600" y="395" font-size="12" font-weight="700" fill="#e5e7eb" text-anchor="middle" >ESP32-C3</text>
+<text x="600" y="412" font-size="12" font-weight="400" fill="#9ca3af" text-anchor="middle" >SuperMini</text>
+<text x="600" y="222" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" >USB-C · 5 V in</text>
+<circle cx="470" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="482" y="305" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="start" >GPIO 4</text>
+<circle cx="730" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="305" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="end" >GPIO 5</text>
+<circle cx="470" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="482" y="345" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="start" >GPIO 3</text>
+<circle cx="730" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="345" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="end" >GPIO 6</text>
+<circle cx="470" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="482" y="385" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="start" >GPIO 2</text>
+<circle cx="730" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="385" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="end" >GPIO 7</text>
+<circle cx="470" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="482" y="425" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="start" >GPIO 1</text>
+<circle cx="730" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="425" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="end" >GPIO 8</text>
+<circle cx="730" cy="520" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="524" font-size="12" font-weight="700" fill="#dbeafe" text-anchor="end" >G</text>
+<circle cx="730" cy="545" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="549" font-size="12" font-weight="700" fill="#dbeafe" text-anchor="end" >V</text>
+<circle cx="730" cy="570" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="718" y="574" font-size="12" font-weight="700" fill="#dbeafe" text-anchor="end" >S</text>
+<text x="700" y="549" font-size="13" font-weight="700" fill="#dbeafe" text-anchor="end" >GPIO 10</text>
+<circle cx="570" cy="650" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="570" y="638" font-size="12" font-weight="700" fill="#fecaca" text-anchor="middle" >5V</text>
+<circle cx="630" cy="650" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<text x="630" y="638" font-size="12" font-weight="700" fill="#e5e7eb" text-anchor="middle" >GND</text>
+<path d="M360,300 L470,300" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,300 L470,300" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,300 L840,300" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,300 L840,300" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,340 L470,340" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,340 L470,340" fill="none" stroke="#db2777" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,340 L840,340" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,340 L840,340" fill="none" stroke="#db2777" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,380 L470,380" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,380 L470,380" fill="none" stroke="#ca8a04" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,380 L840,380" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,380 L840,380" fill="none" stroke="#ca8a04" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,420 L470,420" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360,420 L470,420" fill="none" stroke="#ea580c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,420 L840,420" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,420 L840,420" fill="none" stroke="#ea580c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170,415 L130,415 L130,715 L1070,715 L1070,415 L1030,415" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170,415 L130,415 L130,715 L1070,715 L1070,415 L1030,415" fill="none" stroke="#dc2626" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170,445 L110,445 L110,745 L1090,745 L1090,445 L1030,445" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170,445 L110,445 L110,745 L1090,745 L1090,445 L1030,445" fill="none" stroke="#1f2937" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570,650 L570,715" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570,650 L570,715" fill="none" stroke="#dc2626" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630,650 L630,745" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630,650 L630,745" fill="none" stroke="#1f2937" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="570" cy="715" r="6" fill="#dc2626"/><circle cx="630" cy="745" r="6" fill="#1f2937"/>
+<text x="300" y="705" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" >5 V</text>
+<text x="380" y="735" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle" >GND</text>
+<circle cx="360" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="470" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="840" cy="300" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="360" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="470" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="840" cy="340" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="360" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="470" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="840" cy="380" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="360" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="470" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="840" cy="420" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="170" cy="415" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="170" cy="445" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="1030" cy="415" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="1030" cy="445" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="570" cy="650" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="630" cy="650" r="6" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<path d="M730,520 L880,520" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,520 L880,520" fill="none" stroke="#78350f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,545 L880,545" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,545 L880,545" fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,570 L880,570" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,570 L880,570" fill="none" stroke="#f97316" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="730" cy="520" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="545" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="730" cy="570" r="5" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+<rect x="880" y="505" width="130" height="80" rx="8" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="866" y="535" width="158" height="16" rx="4" fill="#3b82f6" stroke="#1e3a8a"/>
+<circle cx="980" cy="545" r="16" fill="#f8fafc" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="974" y="509" width="12" height="60" rx="6" fill="#f8fafc" stroke="#1e3a8a"/>
+<text x="922" y="535" font-size="14" font-weight="700" fill="#eff6ff" text-anchor="middle" >SG90</text>
+<text x="922" y="575" font-size="11" font-weight="400" fill="#dbeafe" text-anchor="middle" >pen servo</text>
+<text x="805" y="510" font-size="11" font-weight="600" fill="#78350f" text-anchor="middle" >brown</text>
+<text x="805" y="539" font-size="11" font-weight="600" fill="#dc2626" text-anchor="middle" >red</text>
+<text x="805" y="590" font-size="11" font-weight="600" fill="#ea580c" text-anchor="middle" >orange</text>
+<text x="40" y="790" font-size="13" font-weight="500" fill="#334155" text-anchor="start" >• Motors and servo need 5 V: power the robot through USB-C and take power from the 5V pin, not 3V3. If your expansion board has a 3.3 V / 5 V jumper for the V pins, set it to 5 V.</text>
+<text x="40" y="815" font-size="13" font-weight="500" fill="#334155" text-anchor="start" >• A wheel turns the wrong way? Swap IN1↔IN4 and IN2↔IN3 on that driver.   • The pin numbers are printed next to each header on the expansion board.</text>
+</svg>
