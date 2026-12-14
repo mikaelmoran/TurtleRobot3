@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.1
+
+- Settings → Wheels: type in the wheel diameter and wheel base directly, with a picture that shows where to measure
+- Reset the wheels to the default values with one button
+- The calibration tests still set the values for you
+
 ## 3.0.0
 
 First public release.

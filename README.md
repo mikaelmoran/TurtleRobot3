@@ -80,7 +80,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.1-factory.bin
 ```
 
 ## Help
@@ -105,7 +105,7 @@ Be on the same WiFi as the robot and type `http://` (not https). Some Android ph
 
 <details><summary><b>Drawings are the wrong size or circles do not close</b></summary>
 
-Run *Settings → Calibration*: drive 200 mm and enter the measured distance, then turn 360° and enter the real angle.
+Run *Settings → Calibration*: drive 200 mm and enter the measured distance, then turn 360° and enter the real angle. If you already know the wheel diameter and wheel base, you can type them in under *Settings → Wheels*.
 </details>
 
 <details><summary><b>A wheel turns the wrong way</b></summary>
