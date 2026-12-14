@@ -65,7 +65,7 @@ TurtleRobot is a small robot that drives over a sheet of paper and draws with a 
 | Left motor IN1 · IN2 · IN3 · IN4 | GPIO 4 · 3 · 2 · 1 |
 | Right motor IN1 · IN2 · IN3 · IN4 | GPIO 5 · 6 · 7 · 8 |
 | Pen servo signal | GPIO 10 |
-| Drivers and servo power | 5 V and GND |
+| Drivers and servo power | 5V and GND (the same 5 V that comes in through USB-C) |
 
 The full parts list, print settings and build guide are on the MakerWorld page.
 
