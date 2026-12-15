@@ -107,7 +107,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.2.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.2.1-factory.bin
 ```
 
 ## Help
@@ -126,6 +126,8 @@ The setup hotspot appears when the robot cannot join a known network. It stays o
 </details>
 
 <details><summary><b>turtlebot.local does not open</b></summary>
+
+Just chosen your WiFi? Switch the robot off and on again and wait 20 seconds (needed in version 3.2.0 and older).
 
 Be on the same WiFi as the robot and type `http://` (not https). Some Android phones and networks do not support `.local` names – use the robot's IP address from your router's device list instead.
 </details>

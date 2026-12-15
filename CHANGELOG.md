@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.1
+
+- Fixed: after choosing your WiFi the first time, the robot's page did not open until the robot was switched off and on. It now restarts by itself
+
 ## 3.2.0
 
 - Try TurtleRobot without a robot: the online demo runs the Studio, Kids mode and Blockly in your browser with a simulated robot

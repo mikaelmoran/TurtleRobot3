@@ -1,12 +1,10 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "released": "2026-12-15",
-  "ota": "firmware/turtlerobot3-3.2.0-ota.bin",
-  "size": 1696368,
+  "ota": "firmware/turtlerobot3-3.2.1-ota.bin",
+  "size": 1696800,
   "notes": [
-    "Try TurtleRobot without a robot: the online demo runs the Studio, Kids mode and Blockly in your browser with a simulated robot",
-    "Smaller web pages that load faster from the robot",
-    "Fixed: reloading the Studio while the robot draws no longer shows a false straight line across the drawing"
+    "Fixed: after choosing your WiFi the first time, the robot's page did not open until the robot was switched off and on. It now restarts by itself"
   ],
-  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.2.0"
+  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.2.1"
 }
