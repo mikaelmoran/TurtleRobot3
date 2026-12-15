@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.6.1
+
+- The robot on the screen now looks like the printed one, in the Studio and in Blockly. It is see-through, so you can follow the lines under it
+- Choose the colour of the robot and its tyres to match your own print (Settings, Robot size)
+- Fixed: the text box in the Studio now closes when you choose the Move tool
+
 ## 3.6.0
 
 - Kids mode has a game: 30 levels in five worlds. Lay out cards to collect shells, get past crabs and jellyfish and reach the goal, on the screen or with the real turtle. New cards: Dance, Swing, Spin, Repeat and Help

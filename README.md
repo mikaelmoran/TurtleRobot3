@@ -35,6 +35,7 @@ No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): 
 - **Smart route** – shortest pen-up route, backs up instead of turning round, and shows the total time before you start
 - **Not just paper** – it can draw on flat, level surfaces where the wheels get a grip, like cardboard or wood, up to 1 × 1 metre
 - **Paper sizes** – A5 to A1 and US sizes, slower drawing on small paper for clean lines
+- **Looks like yours** – the robot on the screen is drawn like the printed one, in the colours you choose
 - **Pen colours and layers** – pauses for every pen change
 - **Carries on after a power cut** – put it back on the start point, press Continue and it draws the rest
 - **Works without home WiFi** – the robot can make its own network, at school, at a fair or on holiday
@@ -112,7 +113,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.6.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.6.1-factory.bin
 ```
 
 ## Help
