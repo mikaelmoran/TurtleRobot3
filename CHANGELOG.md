@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.0
+
+- Try TurtleRobot without a robot: the online demo runs the Studio, Kids mode and Blockly in your browser with a simulated robot
+- Smaller web pages that load faster from the robot
+- Fixed: reloading the Studio while the robot draws no longer shows a false straight line across the drawing
+
 ## 3.1.1
 
 - Fixed: the Continue and Stop buttons in the Studio's pen change box were greyed out, so drawings with several colours could not go on

@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://mikaelmoran.github.io/TurtleRobot3/"><b>⚡ Install the firmware in your browser</b></a> ·
+  <a href="https://mikaelmoran.github.io/TurtleRobot3/demo/"><b>Try the demo</b></a> ·
   <a href="https://makerworld.com/en/models/3823886-turtlerobot-v-3"><b>3D model</b></a> ·
   <a href="../../releases/latest">Download</a> ·
   <a href="#getting-started">Getting started</a> ·
@@ -22,6 +23,8 @@
 ## What is it?
 
 TurtleRobot is a small robot that drives over a sheet of paper and draws with a real pen. It hosts its own web app, so there is nothing to install: open the robot's page in a browser and start drawing – or program it with blocks.
+
+No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): the real app in your browser with a simulated robot.
 
 - **Drawing studio** – lines, freehand, circles, rectangles, arcs, smooth curves, stars, spirals, hearts, arrows and text
 - **Templates** – mandala, flower, maze, spirograph, turning squares and a name plate
@@ -104,7 +107,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.1.1-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.2.0-factory.bin
 ```
 
 ## Help
