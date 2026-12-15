@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://mikaelmoran.github.io/TurtleRobot3/"><b>⚡ Install the firmware in your browser</b></a> ·
+  <a href="https://makerworld.com/en/models/3823886-turtlerobot-v-3"><b>3D model</b></a> ·
   <a href="../../releases/latest">Download</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="#help">Help</a>
@@ -62,7 +63,7 @@ The Studio and Blockly have their own phone layout. Add the page to your home sc
 
 ## Getting started
 
-1. **Print and build** the robot – see the 3D model and build guide on MakerWorld *(link coming soon)*.
+1. **Print and build** the robot – get the [3D model on MakerWorld](https://makerworld.com/en/models/3823886-turtlerobot-v-3).
 2. **Install the firmware** – open the [web installer](https://mikaelmoran.github.io/TurtleRobot3/) in **Chrome or Edge** on a computer, connect the ESP32-C3 with a USB data cable and press **Install TurtleRobot**. Allow *Erase device* the first time.
 3. **Connect to WiFi** – on your phone, join the WiFi **`TurtleRobot-AP`**. A setup page opens (or go to `192.168.4.1`). Choose your home network (2.4 GHz) and enter the password.
 4. **Open the studio** – go to **http://turtlebot.local** (or the robot's IP address from your router).
@@ -88,7 +89,7 @@ The Studio and Blockly have their own phone layout. Add the page to your home sc
 | Pen servo signal | GPIO 10 |
 | Drivers and servo power | 5V and GND (the same 5 V that comes in through USB-C) |
 
-The full parts list, print settings and build guide are on the MakerWorld page.
+The full parts list, print settings and build guide are on the [MakerWorld page](https://makerworld.com/en/models/3823886-turtlerobot-v-3).
 
 ## Firmware files
 
