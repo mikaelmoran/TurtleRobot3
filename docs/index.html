@@ -169,7 +169,7 @@
       <p class="sub">Connect the robot's ESP32-C3 board to your computer with a USB cable and press the button. It takes about a minute.</p>
       <div class="install">
         <div class="card flash-card">
-          <h3>TurtleRobot firmware <span class="ver" id="verTag">v3.4.0</span></h3>
+          <h3>TurtleRobot firmware <span class="ver" id="verTag">v3.5.0</span></h3>
           <p class="small" style="margin:0">For ESP32-C3 boards · includes the drawing studio and Blockly</p>
           <esp-web-install-button manifest="manifest.json">
             <button slot="activate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Install TurtleRobot</button>
@@ -190,7 +190,7 @@
             <li><span class="dot">!</span><span>Close other programs that use the port (Arduino IDE, PlatformIO, serial monitors).</span></li>
             <li><span class="dot">!</span><span>Windows: if no port shows up, install the <a href="https://www.espressif.com/en/support/download/other-tools" rel="noopener">USB driver from Espressif</a> or let Windows Update find it.</span></li>
           </ul>
-          <p class="small" style="margin:16px 0 0">Prefer a file? Download the <a id="dlFactory" href="firmware/turtlerobot3-3.4.0-factory.bin">factory image</a> (flash at address 0x0) or get every version from the <a id="relLink" href="https://github.com/">Releases page</a>.</p>
+          <p class="small" style="margin:16px 0 0">Prefer a file? Download the <a id="dlFactory" href="firmware/turtlerobot3-3.5.0-factory.bin">factory image</a> (flash at address 0x0) or get every version from the <a id="relLink" href="https://github.com/">Releases page</a>.</p>
         </div>
       </div>
     </div>
@@ -203,8 +203,8 @@
       <div class="steps">
         <div class="card step"><h3>Print &amp; build</h3><p>Print the parts and follow the build guide on <a id="mwLink" href="#hardware">MakerWorld</a>. Wire the motors and the pen servo as shown under <a href="#hardware">Hardware</a>.</p></div>
         <div class="card step"><h3>Install the firmware</h3><p>Use the <b>Install</b> button above. When it says <i>Installation complete</i>, unplug the cable and power the robot as usual.</p></div>
-        <div class="card step"><h3>Connect to your WiFi</h3><p>On your phone, join the WiFi <code>TurtleRobot-AP</code>. A page opens (or go to <code>192.168.4.1</code>). Pick your home network, type the password and save. The robot restarts and is ready after about 20 seconds. It only works on <b>2.4 GHz</b> WiFi.</p></div>
-        <div class="card step"><h3>Open the studio</h3><p>Back on your home network, open <a href="http://turtlebot.local" rel="nofollow">http://turtlebot.local</a> in any browser. If that does not work, use the robot's IP address from your router's list of devices.</p></div>
+        <div class="card step"><h3>Connect to your WiFi</h3><p>On your phone, join the WiFi <code>TurtleRobot-AP</code>. A page opens (or go to <code>192.168.4.1</code>). Pick your home network and type the password: the page then shows the robot's address. It only works on <b>2.4 GHz</b> WiFi. No WiFi? Press <b>Draw now without home WiFi</b> and open <code>http://192.168.4.1</code>.</p></div>
+        <div class="card step"><h3>Open the studio</h3><p>Back on your home network, open <a href="http://turtlebot.local" rel="nofollow">http://turtlebot.local</a> in any browser. If that does not work, use the address with numbers that the WiFi page showed you, or look in your router's list of devices.</p></div>
         <div class="card step"><h3>Set up the pen</h3><p>In <b>Settings</b>, set the pen's up and down angles, enter the robot's size and run the two short <b>calibration</b> tests for distance and turning.</p></div>
         <div class="card step"><h3>Draw!</h3><p>Choose a paper size, draw or pick a template, place the robot on the ⊕ start mark with its nose up and press <b>Draw!</b></p></div>
       </div>
@@ -309,13 +309,17 @@
       <details><summary>How do I update the firmware later?</summary>
         <p>Easiest: open <b>Settings → System</b> on the robot's page and press <b>Update now</b> (from version 3.0.2). By hand: download the file ending in <code>-ota.bin</code> from the <a class="relLinkX" href="https://github.com/">Releases page</a>, open <code>http://turtlebot.local/update</code> and upload it. Your settings and calibration are kept. You can also use the Install button on this page and skip erasing.</p></details>
       <details><summary>The TurtleRobot-AP WiFi does not show up</summary>
-        <p>The setup hotspot appears when the robot cannot join a known network. It stays on for 3 minutes, then the robot restarts and tries again. Power the robot off and on, wait 20 seconds and look again.</p></details>
+        <p>It appears about 20 seconds after the start, when the robot has no WiFi saved or cannot find it. If the robot does find your home network, open its page there instead. Turn the phone's WiFi off and on to refresh the list: the robot's network can be gone for a few seconds while it looks for your home network.</p></details>
       <details><summary>turtlebot.local does not open</summary>
         <ul><li>Just chosen your WiFi? Switch the robot off and on again and wait 20 seconds (needed in version 3.2.0 and older).</li><li>Make sure your phone or computer is on the same WiFi as the robot.</li><li>Some Android phones and some networks do not support <code>.local</code> names – use the IP address shown in your router's device list (often called <i>turtlebot</i>).</li><li>Type <code>http://</code> in front – not https.</li></ul></details>
       <details><summary>Can it draw on other things than paper?</summary>
         <p>Yes, on flat, level and firm surfaces where the wheels get a grip, like cardboard or wood, up to 1 × 1 metre. Use a pen that suits the surface and try a corner first. On slippery surfaces such as glass the wheels may slip, and the lines end up in the wrong place. It cannot climb walls or slopes, and carpet is too soft.</p></details>
+      <details><summary>Can I use it without WiFi or internet?</summary>
+        <p>Yes. The robot can make its own network: press <b>Draw now without home WiFi</b> the first time, or <b>Use the robot's own network</b> under <b>Settings → WiFi settings</b>. Connect your phone to it and open <code>http://192.168.4.1</code>. If the phone warns that there is no internet, stay connected. Only the automatic update check needs internet.</p></details>
+      <details><summary>The power went in the middle of a drawing</summary>
+        <p>Leave the paper where it is. Switch the robot on, put it back on the start point with its nose up and open its page. Press <b>Continue</b> and it drives back to where it was and draws the rest (from version 3.5.0).</p></details>
       <details><summary>I want to move the robot to another WiFi</summary>
-        <p>Take it out of range of the old network (or turn the old router off) and restart it. The <code>TurtleRobot-AP</code> hotspot appears and you can pick the new network. Flashing with <b>Erase device</b> also clears the saved WiFi.</p></details>
+        <p>Open <b>Settings → WiFi settings</b> on the robot's page and pick the new one. If the old network is out of reach, the robot makes its own, <code>TurtleRobot-AP</code>: connect to it and choose there. Flashing with <b>Erase device</b> also clears the saved WiFi.</p></details>
       <details><summary>The drawing is too big or too small, or circles do not close</summary>
         <p>Run the calibration in <b>Settings → Calibration</b>: drive 200 mm and enter what you measured, then turn 360° and enter the real angle. Make sure the wheels do not slip on the paper.</p></details>
       <details><summary>Which browsers work?</summary>

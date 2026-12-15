@@ -1,14 +1,14 @@
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "released": "2026-12-15",
-  "ota": "firmware/turtlerobot3-3.4.0-ota.bin",
-  "size": 1707648,
+  "ota": "firmware/turtlerobot3-3.5.0-ota.bin",
+  "size": 1609536,
   "notes": [
-    "Smooth curves: circles, petals, letters and freehand lines are drawn in one sweep instead of as many short lines with a stop in between. Rounder, and much faster: the sample flower takes 3 minutes instead of 5 min 39 s. Corners stay sharp",
-    "Blockly programs made of many small steps and turns also become smooth curves",
-    "New switch in the Studio (Drawing tab): Smooth curves. On from the start; turn it off to draw line by line",
-    "Short lines are faster too, with smoother starts and stops",
-    "Better time estimates in Blockly and Kids mode: they now follow the robot's own rules"
+    "Power cut in the middle of a drawing? The robot remembers how far it came. Put it back on the start point, press Continue and it draws the rest. It never starts by itself",
+    "Works without home WiFi: the robot can make its own network, for example at school, at a fair or on holiday. Choose a name and password if several robots share a room",
+    "New WiFi page: shows the robot's address when it is connected, says what went wrong if it is not, and lets you change network at any time (Settings, WiFi settings)",
+    "If your router is slow to start after a power cut, the robot finds its way back to it by itself",
+    "Even smoother curves: about half as many pieces per curve, so the robot runs more evenly"
   ],
-  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.4.0"
+  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.5.0"
 }

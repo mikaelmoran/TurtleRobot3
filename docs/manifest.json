@@ -1,13 +1,13 @@
 {
   "name": "TurtleRobot 3.0",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "parts": [
         {
-          "path": "firmware/turtlerobot3-3.4.0-factory.bin",
+          "path": "firmware/turtlerobot3-3.5.0-factory.bin",
           "offset": 0
         }
       ]

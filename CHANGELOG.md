@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.5.0
+
+- Power cut in the middle of a drawing? The robot remembers how far it came. Put it back on the start point, press Continue and it draws the rest. It never starts by itself
+- Works without home WiFi: the robot can make its own network, for example at school, at a fair or on holiday. Choose a name and password if several robots share a room
+- New WiFi page: shows the robot's address when it is connected, says what went wrong if it is not, and lets you change network at any time (Settings, WiFi settings)
+- If your router is slow to start after a power cut, the robot finds its way back to it by itself
+- Even smoother curves: about half as many pieces per curve, so the robot runs more evenly
+
 ## 3.4.0
 
 - Smooth curves: circles, petals, letters and freehand lines are drawn in one sweep instead of as many short lines with a stop in between. Rounder, and much faster: the sample flower takes 3 minutes instead of 5 min 39 s. Corners stay sharp

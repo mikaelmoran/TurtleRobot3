@@ -35,6 +35,8 @@ No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): 
 - **Not just paper** – it can draw on flat, level surfaces where the wheels get a grip, like cardboard or wood, up to 1 × 1 metre
 - **Paper sizes** – A5 to A1 and US sizes, slower drawing on small paper for clean lines
 - **Pen colours and layers** – pauses for every pen change
+- **Carries on after a power cut** – put it back on the start point, press Continue and it draws the rest
+- **Works without home WiFi** – the robot can make its own network, at school, at a fair or on holiday
 - **Safety** – knows its own size, stays on the paper and drives round virtual walls
 - **Kids mode** – a simpler, playful page for children: crayons, stamps, surprise pictures, driving and arrow-card puzzles
 - **Made for phones too** – draw with your finger, zoom with two, everything within thumb reach
@@ -69,7 +71,7 @@ The Studio and Blockly have their own phone layout. Add the page to your home sc
 
 1. **Print and build** the robot – get the [3D model on MakerWorld](https://makerworld.com/en/models/3823886-turtlerobot-v-3).
 2. **Install the firmware** – open the [web installer](https://mikaelmoran.github.io/TurtleRobot3/) in **Chrome or Edge** on a computer, connect the ESP32-C3 with a USB data cable and press **Install TurtleRobot**. Allow *Erase device* the first time.
-3. **Connect to WiFi** – on your phone, join the WiFi **`TurtleRobot-AP`**. A setup page opens (or go to `192.168.4.1`). Choose your home network (2.4 GHz) and enter the password.
+3. **Connect to WiFi** – on your phone, join the WiFi **`TurtleRobot-AP`**. A page opens (or go to `192.168.4.1`). Choose your home network (2.4 GHz) and enter the password; the page then shows the robot's address. No WiFi? Press **Draw now without home WiFi**.
 4. **Open the studio** – go to **http://turtlebot.local** (or the robot's IP address from your router).
 5. **Set up** – in *Settings*, set the pen up/down angles, enter the robot's size and run the two calibration tests.
 6. **Draw!** – choose the paper size, place the robot on the ⊕ start mark with its nose up and press **Draw!**
@@ -108,7 +110,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.4.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.5.0-factory.bin
 ```
 
 ## Help
@@ -123,7 +125,7 @@ esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.4.0-factory.bin
 
 <details><summary><b>The TurtleRobot-AP WiFi does not show up</b></summary>
 
-The setup hotspot appears when the robot cannot join a known network. It stays on for 3 minutes, then the robot restarts and tries again. Power it off and on and wait 20 seconds.
+It appears about 20 seconds after the start, when the robot has no WiFi saved or cannot find it. If the robot does find your home network, open its page there instead. Turn the phone's WiFi off and on to refresh the list: the robot's network can be gone for a few seconds while it looks for your home network.
 </details>
 
 <details><summary><b>turtlebot.local does not open</b></summary>
