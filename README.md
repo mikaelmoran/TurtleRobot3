@@ -32,6 +32,7 @@ No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): 
 - **Fill and patterns** – hatch shapes and repeat them in a grid or a ring
 - **Images** – import photos, SVG or DXF and turn them into pen lines
 - **Smart route** – shortest pen-up route, backs up instead of turning round, and shows the total time before you start
+- **Not just paper** – it can draw on flat, level surfaces where the wheels get a grip, like cardboard or wood, up to 1 × 1 metre
 - **Paper sizes** – A5 to A1 and US sizes, slower drawing on small paper for clean lines
 - **Pen colours and layers** – pauses for every pen change
 - **Safety** – knows its own size, stays on the paper and drives round virtual walls
