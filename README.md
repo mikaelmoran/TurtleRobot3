@@ -31,6 +31,8 @@ TurtleRobot is a small robot that drives over a sheet of paper and draws with a 
 - **Paper sizes** – A5 to A1 and US sizes, slower drawing on small paper for clean lines
 - **Pen colours and layers** – pauses for every pen change
 - **Safety** – knows its own size, stays on the paper and drives round virtual walls
+- **Kids mode** – a simpler, playful page for children: crayons, stamps, surprise pictures, driving and arrow-card puzzles
+- **Made for phones too** – draw with your finger, zoom with two, everything within thumb reach
 - **Blockly Studio** – learn to code with blocks, with a live preview
 - **Updates over WiFi** – no cable needed after the first install
 
@@ -38,6 +40,25 @@ TurtleRobot is a small robot that drives over a sheet of paper and draws with a 
 |---|---|
 | ![Route and time](docs/img/route.jpg) | ![Templates](docs/img/templates.jpg) |
 | ![Fonts](docs/img/fonts.jpg) | ![Blockly](docs/img/blockly.jpg) |
+
+## Kids mode
+
+Press **Kids** in the Studio or open `http://turtlebot.local/kids`.
+
+![Kids mode on a phone: drawing with stamps, the turtle drawing the picture, driving with the joystick and an arrow-card puzzle](docs/img/kids.jpg)
+
+- **Draw** – crayons, 16 stamps, magic patterns, your own name and surprise pictures. The turtle asks for a new pen when the colour changes.
+- **Drive** – steer with the joystick, put the pen down and draw while you drive, or press Spin, Wiggle and Dance.
+- **Code** – lay out arrow cards to bring the turtle to the star. Rocks appear as it gets harder.
+- **For grown-ups** – hold the lock and solve a multiplication to choose the paper, have the turtle read its messages aloud, always start in kids mode, or copy the picture to the Studio.
+
+![Kids mode on a tablet](docs/img/kids-tablet.jpg)
+
+## On your phone
+
+The Studio and Blockly have their own phone layout. Add the page to your home screen to open it like an app.
+
+![The Studio on a phone: templates, a drawing in progress, driving and Blockly](docs/img/mobile.jpg)
 
 ## Getting started
 
@@ -82,7 +103,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.0.2-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.1.0-factory.bin
 ```
 
 ## Help

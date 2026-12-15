@@ -96,6 +96,17 @@
     .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
     .pill { font-size: 13.5px; font-weight: 650; padding: 6px 12px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
 
+    /* phones */
+    .phones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+    @media (max-width: 900px) { .phones { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -24px; padding: 4px 24px 20px; gap: 18px; } .phone { flex: 0 0 min(68vw, 260px); scroll-snap-align: center; } }
+    .phone { margin: 0; }
+    .phone img { display: block; width: 100%; height: auto; border: 7px solid #0f172a; border-radius: 32px; box-shadow: var(--shadow-lg); cursor: zoom-in; }
+    .phone figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; } .phone b { display: block; color: var(--text); font-size: 17px; }
+    #kids { background: linear-gradient(180deg, #e3f8f9, #d3f1f3); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .kids-more { display: grid; grid-template-columns: 1.35fr 1fr; gap: 30px; align-items: center; margin-top: 44px; }
+    @media (max-width: 900px) { .kids-more { grid-template-columns: 1fr; } }
+    .kids-more > img { display: block; width: 100%; height: auto; border: 9px solid #0f172a; border-radius: 24px; box-shadow: var(--shadow-lg); cursor: zoom-in; }
+
     /* tables */
     table { width: 100%; border-collapse: collapse; font-size: 15px; }
     th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
@@ -127,6 +138,7 @@
         <a href="#install">Install</a>
         <a href="#start">Getting started</a>
         <a href="#features">Features</a>
+        <a href="#kids">Kids mode</a>
         <a href="#hardware">Hardware</a>
         <a href="#help">Help</a>
         <a id="navGithub" href="https://github.com/">GitHub</a>
@@ -156,7 +168,7 @@
       <p class="sub">Connect the robot's ESP32-C3 board to your computer with a USB cable and press the button. It takes about a minute.</p>
       <div class="install">
         <div class="card flash-card">
-          <h3>TurtleRobot firmware <span class="ver" id="verTag">v3.0.2</span></h3>
+          <h3>TurtleRobot firmware <span class="ver" id="verTag">v3.1.0</span></h3>
           <p class="small" style="margin:0">For ESP32-C3 boards · includes the drawing studio and Blockly</p>
           <esp-web-install-button manifest="manifest.json">
             <button slot="activate"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Install TurtleRobot</button>
@@ -177,7 +189,7 @@
             <li><span class="dot">!</span><span>Close other programs that use the port (Arduino IDE, PlatformIO, serial monitors).</span></li>
             <li><span class="dot">!</span><span>Windows: if no port shows up, install the <a href="https://www.espressif.com/en/support/download/other-tools" rel="noopener">USB driver from Espressif</a> or let Windows Update find it.</span></li>
           </ul>
-          <p class="small" style="margin:16px 0 0">Prefer a file? Download the <a id="dlFactory" href="firmware/turtlerobot3-3.0.2-factory.bin">factory image</a> (flash at address 0x0) or get every version from the <a id="relLink" href="https://github.com/">Releases page</a>.</p>
+          <p class="small" style="margin:16px 0 0">Prefer a file? Download the <a id="dlFactory" href="firmware/turtlerobot3-3.1.0-factory.bin">factory image</a> (flash at address 0x0) or get every version from the <a id="relLink" href="https://github.com/">Releases page</a>.</p>
         </div>
       </div>
     </div>
@@ -213,7 +225,46 @@
         <div class="card feature"><img src="img/drawing-panel.jpg" alt="Paper and layers" data-zoom loading="lazy"><div class="txt"><h3>Paper, pens and layers</h3><p>A5 to A1 and US sizes, slower drawing on small paper for clean lines, one layer per pen colour and a pause for every pen change.</p></div></div>
       </div>
       <div class="pills">
-        <span class="pill">Image &amp; photo tracing</span><span class="pill">SVG &amp; DXF import</span><span class="pill">SVG export</span><span class="pill">Joystick driving</span><span class="pill">Auto-save</span><span class="pill">Undo / redo</span><span class="pill">Snap to grid &amp; points</span><span class="pill">Updates over WiFi</span>
+        <span class="pill">Kids mode</span><span class="pill">Phone layout</span><span class="pill">Image &amp; photo tracing</span><span class="pill">SVG &amp; DXF import</span><span class="pill">SVG export</span><span class="pill">Joystick driving</span><span class="pill">Auto-save</span><span class="pill">Undo / redo</span><span class="pill">Snap to grid &amp; points</span><span class="pill">Updates over WiFi</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="kids">
+    <div class="wrap">
+      <h2>Kids mode: Turtle Island</h2>
+      <p class="sub">A simpler, playful page for children. Press <b>Kids</b> in the Studio or open <code>http://turtlebot.local/kids</code> on a phone or tablet.</p>
+      <div class="phones">
+        <figure class="phone"><img src="img/kids-draw.jpg" alt="Kids mode: a picture made of stamps and a crayon line" data-zoom loading="lazy"><figcaption><b>Draw</b>Crayons, 16 stamps, magic patterns, your name and surprise pictures.</figcaption></figure>
+        <figure class="phone"><img src="img/kids-busy.jpg" alt="Kids mode: the turtle draws the picture" data-zoom loading="lazy"><figcaption><b>Watch</b>The turtle talks, asks for new pens and celebrates when it is done.</figcaption></figure>
+        <figure class="phone"><img src="img/kids-drive.jpg" alt="Kids mode: driving with the joystick" data-zoom loading="lazy"><figcaption><b>Drive</b>Steer with the joystick, or press Spin, Wiggle and Dance.</figcaption></figure>
+        <figure class="phone"><img src="img/kids-code.jpg" alt="Kids mode: arrow cards that lead to the star" data-zoom loading="lazy"><figcaption><b>Code</b>Lay out arrow cards to reach the star – watch out for the rocks.</figcaption></figure>
+      </div>
+      <div class="kids-more">
+        <img src="img/kids-tablet.jpg" alt="Kids mode on a tablet with a surprise picture of a house, a tree and a car" data-zoom loading="lazy">
+        <div>
+          <h3 style="margin:0 0 6px;font-size:21px">Grown-ups stay in charge</h3>
+          <p style="margin:0;color:var(--muted)">Hold the lock and solve a multiplication to open the settings.</p>
+          <ul class="checklist">
+            <li><span class="dot">✓</span><span>Choose paper and start point, or draw everything with <b>one pen</b>.</span></li>
+            <li><span class="dot">✓</span><span>Let the turtle <b>read its messages aloud</b> for children who cannot read yet.</span></li>
+            <li><span class="dot">✓</span><span><b>Always open kids mode</b> on the child's tablet.</span></li>
+            <li><span class="dot">✓</span><span>Copy the picture to the Studio and keep working on it there.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mobile">
+    <div class="wrap">
+      <h2>Made for your phone</h2>
+      <p class="sub">The sheet fills the screen and the menu sits by your thumb. Draw with one finger, zoom with two, and add the page to your home screen to open it like an app.</p>
+      <div class="phones">
+        <figure class="phone"><img src="img/m-templates.jpg" alt="Templates on a phone" data-zoom loading="lazy"><figcaption><b>Templates</b>Pick a ready-made drawing and place it on the sheet.</figcaption></figure>
+        <figure class="phone"><img src="img/m-busy.jpg" alt="A drawing in progress on a phone" data-zoom loading="lazy"><figcaption><b>Follow along</b>See every line as it is drawn, and how long is left.</figcaption></figure>
+        <figure class="phone"><img src="img/m-drive.jpg" alt="Joystick on a phone" data-zoom loading="lazy"><figcaption><b>Drive</b>A big joystick, right under your thumb.</figcaption></figure>
+        <figure class="phone"><img src="img/m-blockly.jpg" alt="Blockly on a phone" data-zoom loading="lazy"><figcaption><b>Blockly</b>Drag blocks with your finger and press Run.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -255,7 +306,7 @@
       <h2>Help &amp; updates</h2>
       <p class="sub">The most common questions.</p>
       <details><summary>How do I update the firmware later?</summary>
-        <p>Easiest: download the file ending in <code>-ota.bin</code> from the <a class="relLinkX" href="https://github.com/">Releases page</a>, open <code>http://turtlebot.local/update</code> and upload it. Your settings and calibration are kept. You can also use the Install button on this page and skip erasing.</p></details>
+        <p>Easiest: open <b>Settings → System</b> on the robot's page and press <b>Update now</b> (from version 3.0.2). By hand: download the file ending in <code>-ota.bin</code> from the <a class="relLinkX" href="https://github.com/">Releases page</a>, open <code>http://turtlebot.local/update</code> and upload it. Your settings and calibration are kept. You can also use the Install button on this page and skip erasing.</p></details>
       <details><summary>The TurtleRobot-AP WiFi does not show up</summary>
         <p>The setup hotspot appears when the robot cannot join a known network. It stays on for 3 minutes, then the robot restarts and tries again. Power the robot off and on, wait 20 seconds and look again.</p></details>
       <details><summary>turtlebot.local does not open</summary>

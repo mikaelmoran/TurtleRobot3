@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.1.0
+
+- New kids mode (the Kids button, or /kids): draw with crayons, stamps, magic patterns, your name or a surprise picture, drive the turtle, and solve star puzzles with arrow cards
+- Kids mode for grown-ups: hold the lock to choose paper, let the turtle read its messages aloud, always start in kids mode or copy a picture to the Studio
+- New phone layout for the Studio: the sheet fills the screen, with a menu at the bottom for Draw, Drive, Paper and Settings
+- Draw with your finger, zoom with two fingers, and see what is under your finger in a magnifier
+- Blockly on the phone: the blocks fill the screen, with a big Run button that turns into Stop
+- Sharper drawing canvas on phones and high-resolution screens
+- Clicking a shape with Move opens its toolbar
+- Opening the Studio on another device no longer changes the paper set on the robot
+
 ## 3.0.2
 
 - The robot's page checks for new versions and shows what is new (Settings → System)
