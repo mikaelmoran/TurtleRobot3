@@ -1,14 +1,16 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "released": "2026-12-15",
-  "ota": "firmware/turtlerobot3-3.5.0-ota.bin",
-  "size": 1609536,
+  "ota": "firmware/turtlerobot3-3.6.0-ota.bin",
+  "size": 1630720,
   "notes": [
-    "Power cut in the middle of a drawing? The robot remembers how far it came. Put it back on the start point, press Continue and it draws the rest. It never starts by itself",
-    "Works without home WiFi: the robot can make its own network, for example at school, at a fair or on holiday. Choose a name and password if several robots share a room",
-    "New WiFi page: shows the robot's address when it is connected, says what went wrong if it is not, and lets you change network at any time (Settings, WiFi settings)",
-    "If your router is slow to start after a power cut, the robot finds its way back to it by itself",
-    "Even smoother curves: about half as many pieces per curve, so the robot runs more evenly"
+    "Kids mode has a game: 30 levels in five worlds. Lay out cards to collect shells, get past crabs and jellyfish and reach the goal, on the screen or with the real turtle. New cards: Dance, Swing, Spin, Repeat and Help",
+    "New in the Studio: an eraser in three sizes, or any size you type. Rub out part of a line and keep the rest",
+    "Text along an arc: over or under a circle of the size you choose",
+    "Figures: 49 ready-made drawings of animals, vehicles, nature, things and holidays (under Shapes)",
+    "QR codes for a link, a text or your WiFi (under Templates). Use a dark pen. A code takes roughly 6 to 28 minutes, and a thick pen is faster",
+    "Fixed: the robot now lifts the pen for small gaps. Gaps under 4 mm were drawn straight across before",
+    "Fixed: the canvas in the Studio no longer jumps when the robot leaves home or comes back"
   ],
-  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.5.0"
+  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.6.0"
 }

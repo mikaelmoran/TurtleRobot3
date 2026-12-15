@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.6.0
+
+- Kids mode has a game: 30 levels in five worlds. Lay out cards to collect shells, get past crabs and jellyfish and reach the goal, on the screen or with the real turtle. New cards: Dance, Swing, Spin, Repeat and Help
+- New in the Studio: an eraser in three sizes, or any size you type. Rub out part of a line and keep the rest
+- Text along an arc: over or under a circle of the size you choose
+- Figures: 49 ready-made drawings of animals, vehicles, nature, things and holidays (under Shapes)
+- QR codes for a link, a text or your WiFi (under Templates). Use a dark pen. A code takes roughly 6 to 28 minutes, and a thick pen is faster
+- Fixed: the robot now lifts the pen for small gaps. Gaps under 4 mm were drawn straight across before
+- Fixed: the canvas in the Studio no longer jumps when the robot leaves home or comes back
+
 ## 3.5.0
 
 - Power cut in the middle of a drawing? The robot remembers how far it came. Put it back on the start point, press Continue and it draws the rest. It never starts by itself

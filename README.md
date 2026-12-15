@@ -26,9 +26,10 @@ TurtleRobot is a small robot that drives over a sheet of paper and draws with a 
 
 No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): the real app in your browser with a simulated robot.
 
-- **Drawing studio** – lines, freehand, circles, rectangles, arcs, smooth curves, stars, spirals, hearts, arrows and text
-- **Templates** – mandala, flower, maze, spirograph, turning squares and a name plate
-- **Text in many fonts** – single-line pen fonts with å, ä, ö, é, ü, ñ and more, or any font on your computer as outlines
+- **Drawing studio** – lines, freehand, circles, rectangles, arcs, smooth curves, stars, spirals, hearts, arrows and text, plus an eraser
+- **Figures** – 49 ready-made drawings: animals, vehicles, nature, things and holidays
+- **Templates** – mandala, flower, maze, spirograph, turning squares, a name plate and QR codes for a link or your WiFi
+- **Text in many fonts** – single-line pen fonts with å, ä, ö, é, ü, ñ and more, or any font on your computer as outlines, straight or along an arc
 - **Fill and patterns** – hatch shapes and repeat them in a grid or a ring
 - **Images** – import photos, SVG or DXF and turn them into pen lines
 - **Smart route** – shortest pen-up route, backs up instead of turning round, and shows the total time before you start
@@ -38,7 +39,7 @@ No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): 
 - **Carries on after a power cut** – put it back on the start point, press Continue and it draws the rest
 - **Works without home WiFi** – the robot can make its own network, at school, at a fair or on holiday
 - **Safety** – knows its own size, stays on the paper and drives round virtual walls
-- **Kids mode** – a simpler, playful page for children: crayons, stamps, surprise pictures, driving and arrow-card puzzles
+- **Kids mode** – a simpler, playful page for children: crayons, stamps, surprise pictures, driving and a coding game with 30 levels
 - **Made for phones too** – draw with your finger, zoom with two, everything within thumb reach
 - **Blockly Studio** – learn to code with blocks, with a live preview
 - **Updates over WiFi** – no cable needed after the first install
@@ -47,16 +48,17 @@ No robot yet? [Try the demo](https://mikaelmoran.github.io/TurtleRobot3/demo/): 
 |---|---|
 | ![Route and time](docs/img/route.jpg) | ![Templates](docs/img/templates.jpg) |
 | ![Fonts](docs/img/fonts.jpg) | ![Blockly](docs/img/blockly.jpg) |
+| ![Figures, text along an arc and a QR code](docs/img/figures.jpg) | ![Fill and repeat](docs/img/fill.jpg) |
 
 ## Kids mode
 
 Press **Kids** in the Studio or open `http://turtlebot.local/kids`.
 
-![Kids mode on a phone: drawing with stamps, the turtle drawing the picture, driving with the joystick and an arrow-card puzzle](docs/img/kids.jpg)
+![Kids mode on a phone: drawing with stamps, the turtle drawing the picture, driving with the joystick and a level of the coding game](docs/img/kids.jpg)
 
 - **Draw** – crayons, 16 stamps, magic patterns, your own name and surprise pictures. The turtle asks for a new pen when the colour changes.
 - **Drive** – steer with the joystick, put the pen down and draw while you drive, or press Spin, Wiggle and Dance.
-- **Code** – lay out arrow cards to bring the turtle to the star. Rocks appear as it gets harder.
+- **Code** – a game with 30 levels in five worlds. Lay out cards to collect shells, dance past the crabs, swing past the jellyfish and find the treasure. Play on the screen or let the real turtle drive the level.
 - **For grown-ups** – hold the lock and solve a multiplication to choose the paper, have the turtle read its messages aloud, always start in kids mode, or copy the picture to the Studio.
 
 ![Kids mode on a tablet](docs/img/kids-tablet.jpg)
@@ -110,7 +112,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.5.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.6.0-factory.bin
 ```
 
 ## Help
