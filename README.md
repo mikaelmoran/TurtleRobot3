@@ -107,7 +107,7 @@ Every [release](../../releases/latest) has:
 Flashing by hand with esptool:
 
 ```
-esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.3.0-factory.bin
+esptool.py --chip esp32c3 write_flash 0x0 turtlerobot3-3.4.0-factory.bin
 ```
 
 ## Help

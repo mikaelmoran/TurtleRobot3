@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.4.0
+
+- Smooth curves: circles, petals, letters and freehand lines are drawn in one sweep instead of as many short lines with a stop in between. Rounder, and much faster: the sample flower takes 3 minutes instead of 5 min 39 s. Corners stay sharp
+- Blockly programs made of many small steps and turns also become smooth curves
+- New switch in the Studio (Drawing tab): Smooth curves. On from the start; turn it off to draw line by line
+- Short lines are faster too, with smoother starts and stops
+- Better time estimates in Blockly and Kids mode: they now follow the robot's own rules
+
 ## 3.3.0
 
 - More accurate drawings: rounding to whole motor steps no longer adds up, so long drawings with many curves stay in place and the robot finds its way home better

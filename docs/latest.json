@@ -1,15 +1,14 @@
 {
-  "version": "3.3.0",
+  "version": "3.4.0",
   "released": "2026-12-15",
-  "ota": "firmware/turtlerobot3-3.3.0-ota.bin",
-  "size": 1689552,
+  "ota": "firmware/turtlerobot3-3.4.0-ota.bin",
+  "size": 1707648,
   "notes": [
-    "More accurate drawings: rounding to whole motor steps no longer adds up, so long drawings with many curves stay in place and the robot finds its way home better",
-    "Large Blockly programs: the robot now takes the full 4096 steps the page promises",
-    "Safer: other web sites open in your browser can no longer send commands or firmware to the robot",
-    "An update that was cut off can be tried again at once, without restarting the robot",
-    "The Studio and Kids mode use much less battery, also during long drawings",
-    "For your own scripts: commands must now be sent as POST (for example curl -X POST)"
+    "Smooth curves: circles, petals, letters and freehand lines are drawn in one sweep instead of as many short lines with a stop in between. Rounder, and much faster: the sample flower takes 3 minutes instead of 5 min 39 s. Corners stay sharp",
+    "Blockly programs made of many small steps and turns also become smooth curves",
+    "New switch in the Studio (Drawing tab): Smooth curves. On from the start; turn it off to draw line by line",
+    "Short lines are faster too, with smoother starts and stops",
+    "Better time estimates in Blockly and Kids mode: they now follow the robot's own rules"
   ],
-  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.3.0"
+  "page": "https://github.com/mikaelmoran/TurtleRobot3/releases/tag/v3.4.0"
 }
