@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.1
+
+- Fixed: the Continue and Stop buttons in the Studio's pen change box were greyed out, so drawings with several colours could not go on
+
 ## 3.1.0
 
 - New kids mode (the Kids button, or /kids): draw with crayons, stamps, magic patterns, your name or a surprise picture, drive the turtle, and solve star puzzles with arrow cards
