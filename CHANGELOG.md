@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.3.0
+
+- More accurate drawings: rounding to whole motor steps no longer adds up, so long drawings with many curves stay in place and the robot finds its way home better
+- Large Blockly programs: the robot now takes the full 4096 steps the page promises
+- Safer: other web sites open in your browser can no longer send commands or firmware to the robot
+- An update that was cut off can be tried again at once, without restarting the robot
+- The Studio and Kids mode use much less battery, also during long drawings
+- For your own scripts: commands must now be sent as POST (for example curl -X POST)
+
 ## 3.2.1
 
 - Fixed: after choosing your WiFi the first time, the robot's page did not open until the robot was switched off and on. It now restarts by itself
